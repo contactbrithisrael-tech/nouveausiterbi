@@ -4,6 +4,31 @@
   "etabli_le": "2026-09-02",
   "dossier_drive": "https://drive.google.com/drive/folders/1HKyI7v6s7uFR7Tng80easrtZvv6B7vpl",
   "index_drive": "https://docs.google.com/document/d/1XHpmPaUdVky7h56pSCPzkz3dBPNolAgPFwjsbgsSofc/edit",
+  "sources_externes": {
+    "_commentaire": "Liens de référence vers des textes juifs publics. Aucun n'a autorité sur le Rite : sur le Rite, seul le corpus ci-dessus répond. Descriptions reprises de la page Joshua du site (assets/config.js).",
+    "liens": [
+      {
+        "nom": "Sefaria",
+        "url": "https://www.sefaria.org/",
+        "role": "Textes juifs à leur référence exacte : Torah, Talmud, Zohar. Le Rite s'y réfère sans les contenir."
+      },
+      {
+        "nom": "sefarim.fr",
+        "url": "https://sefarim.fr/",
+        "role": "Tanakh en français, traduction du Rabbinat avec l'hébreu en regard. Pas de Talmud."
+      },
+      {
+        "nom": "torah-ai.org",
+        "url": "https://torah-ai.org/",
+        "role": "Service d'étude des sources juives. Il n'est pas du Rite et Joshua ne répond jamais à sa place."
+      },
+      {
+        "nom": "Beth HaMidrash",
+        "url": "https://bethamidrash.org/",
+        "role": "Site d'étude gratuit et non commercial : Tanakh, Talmud, Mishna, Rambam, Zohar, Midrash, avec jusqu'à 20 commentateurs (dont Rachi) au choix. Textes repris de Sefaria. Réserve : sa traduction française est automatique (Google Translate) et non officielle ; elle ne vaut pas une édition."
+      }
+    ]
+  },
   "corps": [
     {
       "code": "symbolique",

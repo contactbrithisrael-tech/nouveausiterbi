@@ -230,7 +230,7 @@ var RBI_CONFIG = {
         }
       ],
       sources: {
-        titre: "Quatre sources, et laquelle fait autorité",
+        titre: "Cinq sources, et laquelle fait autorité",
         paragraphes: [
           "Le corpus du Rite, c'est Joshua. Rituels, traités, " +
           "instructions : sur le Rite, c'est lui qui répond, et rien de " +
@@ -250,7 +250,15 @@ var RBI_CONFIG = {
           "torah-ai.org est un service d'étude consacré aux sources " +
           "juives. Il n'est pas du Rite, il ne parle pas en son nom, et " +
           "Joshua ne répond jamais à sa place : il l'indique quand la " +
-          "question sort de ce qu'il sait, sans préjuger de la réponse."
+          "question sort de ce qu'il sait, sans préjuger de la réponse.",
+
+          "bethamidrash.org est un site d'étude gratuit et sans but " +
+          "commercial : Tanakh, Talmud, Mishna, Rambam, Zohar, Midrash, " +
+          "avec l'hébreu en regard et, au choix, jusqu'à vingt " +
+          "commentateurs, Rachi compris. Ses textes viennent de Sefaria. " +
+          "Sa traduction française, en revanche, est automatique et non " +
+          "officielle : on y va pour lire les commentateurs, non pour " +
+          "s'y fier à la traduction. Il n'a aucune autorité sur le Rite."
         ]
       },
       note: "Une traduction reste un choix. Vous devez pouvoir aller voir " +
