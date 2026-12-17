@@ -26,6 +26,11 @@
         "nom": "Beth HaMidrash",
         "url": "https://bethamidrash.org/",
         "role": "Site d'étude gratuit et non commercial : Tanakh, Talmud, Mishna, Rambam, Zohar, Midrash, avec jusqu'à 20 commentateurs (dont Rachi) au choix. Textes repris de Sefaria. Réserve : sa traduction française est automatique (Google Translate) et non officielle ; elle ne vaut pas une édition."
+      },
+      {
+        "nom": "Talmedia",
+        "url": "https://app.talmedia.org/",
+        "role": "Lecteur gratuit, sans publicité ni inscription, tenu par des bénévoles : hébreu et français côte à côte, Rachi sous le Tanakh, Michna, Talmud de Babylone, Or HaHaïm, Michné Torah, dictionnaire de Jastrow. Réserve : d'après sa propre page, une part de ses traductions est automatique et peut contenir des erreurs, sans qu'elle dise lesquelles."
       }
     ]
   },

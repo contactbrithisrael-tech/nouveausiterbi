@@ -230,7 +230,7 @@ var RBI_CONFIG = {
         }
       ],
       sources: {
-        titre: "Cinq sources, et laquelle fait autorité",
+        titre: "Six sources, et laquelle fait autorité",
         paragraphes: [
           "Le corpus du Rite, c'est Joshua. Rituels, traités, " +
           "instructions : sur le Rite, c'est lui qui répond, et rien de " +
@@ -258,7 +258,15 @@ var RBI_CONFIG = {
           "commentateurs, Rachi compris. Ses textes viennent de Sefaria. " +
           "Sa traduction française, en revanche, est automatique et non " +
           "officielle : on y va pour lire les commentateurs, non pour " +
-          "s'y fier à la traduction. Il n'a aucune autorité sur le Rite."
+          "s'y fier à la traduction. Il n'a aucune autorité sur le Rite.",
+
+          "talmedia.org est un lecteur gratuit, sans publicité ni " +
+          "inscription, tenu par des bénévoles : l'hébreu et le français " +
+          "côte à côte, Rachi sous le Tanakh, la Michna, le Talmud de " +
+          "Babylone. D'après sa propre page, une part de ses traductions " +
+          "est automatique et peut contenir des erreurs, sans qu'elle dise " +
+          "lesquelles. C'est un autre lieu de lecture, non une traduction " +
+          "de référence, et il n'a aucune autorité sur le Rite."
         ]
       },
       note: "Une traduction reste un choix. Vous devez pouvoir aller voir " +
